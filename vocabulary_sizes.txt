@@ -1,0 +1,6 @@
+Raw: 105094, 11516
+To Lower: 105094,9407
+Remove Punctuation & Digits: 81939, 7354
+Remove Stopwords: 47270, 7217
+Stem: 47270, 5925
+Remove Domain Stopwords: 33662, 5275
